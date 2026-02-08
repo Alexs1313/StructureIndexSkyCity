@@ -56,8 +56,9 @@ const SkyCityOnboard = () => {
             style={[
               styles.onimage,
               {
-                resizeMode: 'contain',
-                borderRadius: 12,
+                borderRadius: 15,
+                width: 362,
+                height: 419,
               },
             ]}
           />
@@ -94,7 +95,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
   },
   onimage: {
-    resizeMode: 'contain',
     alignSelf: 'center',
     marginBottom: 30,
   },

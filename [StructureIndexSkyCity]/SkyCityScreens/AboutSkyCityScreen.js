@@ -15,7 +15,7 @@ import { useNavigation } from '@react-navigation/native';
 
 const bgImg = require('../assets/images/background.png');
 const backIcon = require('../assets/images/back_arr.png');
-const appIcon = require('../assets/images/appIcon.png');
+const appIcon = require('../assets/images/icon.png');
 
 const primaryGradient = ['#5B421E', '#FFCE88'];
 const secondaryDark = '#171717';
@@ -30,9 +30,9 @@ const AboutSkyCityScreen = () => {
   const shareApp = async () => {
     try {
       await Share.share({
-        title: 'SkaiCity: Adventure Structure',
+        title: 'Structure Index Sky City',
         message:
-          'SkaiCity: Adventure Structure is a reference app for the tallest urban structures in Australia and New Zealand.\n\nExplore buildings, maps, daily facts and a challenging quiz.\n\n— Sky City',
+          'Structure Index Sky City is a reference app for the tallest urban structures in Australia and New Zealand.\n\nExplore buildings, maps, daily facts and a challenging quiz.\n\n— Sky City',
       });
     } catch (error) {
       console.log('Catch Share error:', error);
@@ -59,12 +59,12 @@ const AboutSkyCityScreen = () => {
             <Image source={appIcon} style={styles.appIcon} />
 
             <Text style={styles.description}>
-              SkaiCity: Adventure Structure is a reference app for the tallest
-              urban structures in Australia and New Zealand. It features
-              detailed building descriptions, an interactive map, daily facts,
-              and a challenging quiz for those who want to gain a deeper
-              understanding of the city's scale. The app works autonomously,
-              without public profiles and without data transfer.
+              Structure Index Sky City is a reference app for the tallest urban
+              structures in Australia and New Zealand. It features detailed
+              building descriptions, an interactive map, daily facts, and a
+              challenging quiz for those who want to gain a deeper understanding
+              of the city's scale. The app works autonomously, without public
+              profiles and without data transfer.
             </Text>
 
             <TouchableOpacity
